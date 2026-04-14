@@ -26,11 +26,11 @@ pin-project = "1.1"
 reqwest = { version = "0.11", features = ["rustls-tls", "trust-dns"], default-features = false }
 hickory-resolver = { version = "0.24.1", features = ["tokio-runtime"] }
 config = { version = "0.14", default-features = false }
-rand = "0.8"
+rand = "0.9"
 itertools = "0.12"
 derive-new = "0.6.0"
 tokio-retry = "0.3"
-bytes = "1.6"
+bytes = "1.11"
 crc = "3.2.1"
 metrics = "0.22.3"
 thiserror = "1.0.59"
